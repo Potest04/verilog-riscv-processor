@@ -1,0 +1,128 @@
+{
+  "directed": {
+    "base": 4194304,
+    "rom_words": 577,
+    "retirements": 66,
+    "coverage": {
+      "ADDI": 18,
+      "SLLI": 6,
+      "ADD": 2,
+      "SUB": 2,
+      "AND": 1,
+      "OR": 1,
+      "XOR": 1,
+      "SLT": 2,
+      "SLL": 2,
+      "SRL": 1,
+      "SRA": 2,
+      "ANDI": 1,
+      "ORI": 1,
+      "XORI": 1,
+      "SLTI": 1,
+      "SRLI": 4,
+      "SRAI": 4,
+      "SW": 3,
+      "LW": 3,
+      "BEQ": 6,
+      "INVALID": 4
+    },
+    "branches_not_taken_taken": [
+      2,
+      4
+    ]
+  },
+  "random_11000": {
+    "base": 4194304,
+    "rom_words": 748,
+    "retirements": 707,
+    "coverage": {
+      "ADDI": 92,
+      "SRA": 29,
+      "SW": 54,
+      "LW": 54,
+      "SUB": 27,
+      "XOR": 27,
+      "SRLI": 31,
+      "ORI": 21,
+      "SRL": 29,
+      "SLLI": 30,
+      "SLL": 34,
+      "BEQ": 63,
+      "SLT": 25,
+      "SLTI": 35,
+      "OR": 29,
+      "XORI": 26,
+      "ADD": 24,
+      "ANDI": 26,
+      "SRAI": 26,
+      "AND": 25
+    },
+    "branches_not_taken_taken": [
+      22,
+      41
+    ]
+  },
+  "random_2026": {
+    "base": 4194304,
+    "rom_words": 747,
+    "retirements": 721,
+    "coverage": {
+      "ADDI": 94,
+      "SLL": 31,
+      "SW": 64,
+      "LW": 64,
+      "BEQ": 52,
+      "SRL": 33,
+      "SRAI": 34,
+      "OR": 24,
+      "SRLI": 30,
+      "ANDI": 30,
+      "AND": 23,
+      "XOR": 29,
+      "SRA": 25,
+      "ADD": 27,
+      "SLTI": 32,
+      "ORI": 31,
+      "SUB": 26,
+      "SLLI": 22,
+      "XORI": 27,
+      "SLT": 23
+    },
+    "branches_not_taken_taken": [
+      26,
+      26
+    ]
+  },
+  "relocated": {
+    "base": 4096,
+    "rom_words": 577,
+    "retirements": 66,
+    "coverage": {
+      "ADDI": 18,
+      "SLLI": 6,
+      "ADD": 2,
+      "SUB": 2,
+      "AND": 1,
+      "OR": 1,
+      "XOR": 1,
+      "SLT": 2,
+      "SLL": 2,
+      "SRL": 1,
+      "SRA": 2,
+      "ANDI": 1,
+      "ORI": 1,
+      "XORI": 1,
+      "SLTI": 1,
+      "SRLI": 4,
+      "SRAI": 4,
+      "SW": 3,
+      "LW": 3,
+      "BEQ": 6,
+      "INVALID": 4
+    },
+    "branches_not_taken_taken": [
+      2,
+      4
+    ]
+  }
+}

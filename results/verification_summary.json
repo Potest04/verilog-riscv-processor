@@ -1,0 +1,138 @@
+[
+  {
+    "name": "alu_tb",
+    "top": "alu_tb",
+    "case": null,
+    "status": "PASS",
+    "seconds": 3.3,
+    "summary": "PASS alu_tb: 6400 vectors, 12800 checks"
+  },
+  {
+    "name": "regfile_tb",
+    "top": "regfile_tb",
+    "case": null,
+    "status": "PASS",
+    "seconds": 3.44,
+    "summary": "PASS regfile_tb: 18720 checks, all read pairs, 17/32-bit instances"
+  },
+  {
+    "name": "calc_tb",
+    "top": "calc_tb",
+    "case": null,
+    "status": "PASS",
+    "seconds": 3.44,
+    "summary": "PASS calc_tb: 59 checks including complete PDF sequence"
+  },
+  {
+    "name": "datapath_tb",
+    "top": "datapath_tb",
+    "case": null,
+    "status": "PASS",
+    "seconds": 3.42,
+    "summary": "PASS datapath_tb: 19 checks; controls, immediates, PC hold/reset"
+  },
+  {
+    "name": "reset_tb",
+    "top": "reset_tb",
+    "case": null,
+    "status": "PASS",
+    "seconds": 3.34,
+    "summary": "PASS reset_tb: 555 checks; ALU/LW/SW interrupted in all five states"
+  },
+  {
+    "name": "directed",
+    "top": "top_proc_tb",
+    "case": "directed",
+    "status": "PASS",
+    "seconds": 3.77,
+    "summary": "PASS top_proc_tb: 66 retirements, 565961 checked values, BASE=00400000"
+  },
+  {
+    "name": "random_11000",
+    "top": "top_proc_tb",
+    "case": "random_11000",
+    "status": "PASS",
+    "seconds": 7.29,
+    "summary": "PASS top_proc_tb: 707 retirements, 6063137 checked values, BASE=00400000"
+  },
+  {
+    "name": "random_2026",
+    "top": "top_proc_tb",
+    "case": "random_2026",
+    "status": "PASS",
+    "seconds": 7.44,
+    "summary": "PASS top_proc_tb: 721 retirements, 6183202 checked values, BASE=00400000"
+  },
+  {
+    "name": "relocated",
+    "top": "top_proc_relocated_tb",
+    "case": "relocated",
+    "status": "PASS",
+    "seconds": 3.87,
+    "summary": "PASS top_proc_tb: 66 retirements, 565961 checked values, BASE=00001000"
+  },
+  {
+    "name": "mut_unsigned_slt",
+    "top": "alu_tb",
+    "case": null,
+    "status": "EXPECTED_FAILURE",
+    "seconds": 3.35,
+    "summary": "Fatal: ALU vector 1602: a=00000000 b=ffffffff op=4 result=00000001 expected=00000000 zero=0"
+  },
+  {
+    "name": "mut_logical_sra",
+    "top": "alu_tb",
+    "case": null,
+    "status": "EXPECTED_FAILURE",
+    "seconds": 3.69,
+    "summary": "Fatal: ALU vector 4021: a=ffffffff b=00000001 op=a result=7fffffff expected=ffffffff zero=0"
+  },
+  {
+    "name": "mut_forwarding",
+    "top": "regfile_tb",
+    "case": null,
+    "status": "EXPECTED_FAILURE",
+    "seconds": 3.47,
+    "summary": "Fatal: regfile read/forward/parameter mismatch iteration 0"
+  },
+  {
+    "name": "mut_calc_decode",
+    "top": "calc_tb",
+    "case": null,
+    "status": "EXPECTED_FAILURE",
+    "seconds": 3.42,
+    "summary": "Fatal: structural encoder buttons=00000000000000000000000000000001 code=0 expected=1"
+  },
+  {
+    "name": "mut_early_write",
+    "top": "top_proc_tb",
+    "case": "directed",
+    "status": "EXPECTED_FAILURE",
+    "seconds": 3.39,
+    "summary": "Fatal: RegWrite stage instruction=0 phase=2 PC=00400000 actual=00000001 expected=00000000"
+  },
+  {
+    "name": "mut_branch",
+    "top": "top_proc_tb",
+    "case": "directed",
+    "status": "EXPECTED_FAILURE",
+    "seconds": 3.81,
+    "summary": "Fatal: retired PC / branch target instruction=49 phase=4 PC=004000d0 actual=004000d0 expected=004000cc"
+  },
+  {
+    "name": "mut_store_phase",
+    "top": "top_proc_tb",
+    "case": "directed",
+    "status": "EXPECTED_FAILURE",
+    "seconds": 3.64,
+    "summary": "Fatal: MemWrite stage instruction=44 phase=2 PC=004000b0 actual=00000001 expected=00000000"
+  },
+  {
+    "name": "mut_reset_write",
+    "top": "reset_tb",
+    "case": null,
+    "status": "EXPECTED_FAILURE",
+    "seconds": 3.35,
+    "summary": "Fatal: reset did not suppress active controls kind=2 stage=3"
+  }
+]

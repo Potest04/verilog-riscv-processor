@@ -1,0 +1,13 @@
+/.Xil/
+/practice.cache/
+/practice.gen/
+/practice.hw/
+/practice.ip_user_files/
+/practice.runs/
+/practice.sim/
+/output/*.zip
+/results/*
+/xsim.dir/
+/*.jou
+/*.log
+__pycache__/

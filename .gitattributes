@@ -1,0 +1,4 @@
+/rtl/** -text
+/sim/** -text
+/tb/** -text
+/vectors/** -text
